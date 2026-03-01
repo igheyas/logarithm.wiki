@@ -115,3 +115,7 @@ Connect it to gradient descent
 Or explain it from an information theory perspective
 
 Or relate it to your Bayesian work
+
+
+<img width="498" height="192" alt="image" src="https://github.com/user-attachments/assets/4cd0496f-88e4-4163-95e7-f13148da8970" />
+
