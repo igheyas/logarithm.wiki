@@ -61,3 +61,57 @@ print(log_x)
 <img width="1160" height="480" alt="image" src="https://github.com/user-attachments/assets/8699da9c-93a8-4a5e-9ed3-b155aebafccb" />
 <img width="1292" height="716" alt="image" src="https://github.com/user-attachments/assets/6d9836b4-b796-4f3a-accd-abd0acdf279d" />
 <img width="1030" height="694" alt="image" src="https://github.com/user-attachments/assets/802f9c25-cba6-48ae-9ecb-92604f5a153f" />
+
+
+# Logarithm in Python
+
+<img width="1452" height="510" alt="image" src="https://github.com/user-attachments/assets/b551a6d4-51a0-4412-8be4-7f8dc453cb9c" />
+
+<img width="1156" height="584" alt="image" src="https://github.com/user-attachments/assets/80e6b44d-517e-4c30-b568-395d5b30ace1" />
+<img width="1824" height="644" alt="image" src="https://github.com/user-attachments/assets/9789e1b3-cb3b-43ee-9419-0cd90bef7b93" />
+<img width="1758" height="730" alt="image" src="https://github.com/user-attachments/assets/12c015c0-b39d-4d7a-97d1-bf9c5f762266" />
+
+<img width="1484" height="588" alt="image" src="https://github.com/user-attachments/assets/1c0df192-a86e-48bc-8a88-6ae222c0284a" />
+
+<img width="1226" height="964" alt="image" src="https://github.com/user-attachments/assets/2ef6fd06-bc64-4e62-ad42-10e52afcdb48" />
+
+<img width="1842" height="802" alt="image" src="https://github.com/user-attachments/assets/0a39b3f0-c296-423e-882f-8ae2097e6667" />
+<img width="1416" height="746" alt="image" src="https://github.com/user-attachments/assets/7041dad0-44ea-4ce0-b988-fb8470dbce37" />
+<img width="1194" height="662" alt="image" src="https://github.com/user-attachments/assets/77257de2-a795-4cc3-90ea-9e4ccb7f51e7" />
+<img width="1294" height="686" alt="image" src="https://github.com/user-attachments/assets/e34f5d73-3f20-40a0-8fb6-170ff8efe9d1" />
+<img width="1314" height="722" alt="image" src="https://github.com/user-attachments/assets/16742adc-bbc0-4fde-8b20-ba8d2e393b49" />
+<img width="1562" height="964" alt="image" src="https://github.com/user-attachments/assets/7754a846-e872-46a1-be75-e8543cbb9ab8" />
+<img width="1080" height="626" alt="image" src="https://github.com/user-attachments/assets/4201aa94-4cea-4e83-be85-d6cb6fd04f70" />
+<img width="1372" height="638" alt="image" src="https://github.com/user-attachments/assets/833a1195-f43b-458b-831f-6bd8c3c20d7a" />
+<img width="1490" height="710" alt="image" src="https://github.com/user-attachments/assets/60a429fd-d1e0-4f0c-ac44-504fef2d0dfc" />
+<img width="1194" height="656" alt="image" src="https://github.com/user-attachments/assets/ecc42dba-e03c-4730-aacf-ee12bc76422f" />
+<img width="1334" height="662" alt="image" src="https://github.com/user-attachments/assets/1645d304-c948-47ab-988e-ac4389b91da4" />
+
+```python
+import numpy as np
+
+x = 3
+
+# Exponent
+y = np.exp(x)
+
+# Log
+z = np.log(y)
+
+print("e^x =", y)
+print("log(e^x) =", z)
+```
+
+<img width="668" height="424" alt="image" src="https://github.com/user-attachments/assets/9fb06dee-e3be-48d8-aa9d-a50490f53f05" />
+
+<img width="1168" height="550" alt="image" src="https://github.com/user-attachments/assets/30d539f1-74de-4e9d-a6ab-bad8351f204f" />
+
+If you want, I can next:
+
+Explain why log appears in cross-entropy
+
+Connect it to gradient descent
+
+Or explain it from an information theory perspective
+
+Or relate it to your Bayesian work
